@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "QuirkyMind"
+abstract: >
+  Code for "Faithful Persona Steering under Incongruity via Dual-Stream Refinement".
+  QuirkyMind disentangles persona identity definition from its expression via
+  Traits Anchoring, In-Context Narrative Refinement (alternating InfoNCE + CE),
+  and Persona-Steered Generalization with LoRA adapters.
+authors:
+  - family-names: Chu
+    given-names: Yu-An
+    affiliation: National Yang Ming Chiao Tung University
+    email: chu1004.ee11@nycu.edu.tw
+  - family-names: Pong
+    given-names: Jen-Ren
+    affiliation: National Yang Ming Chiao Tung University
+    email: jenrenpong.ee14@nycu.edu.tw
+  - family-names: Yeh
+    given-names: Chia-Yao
+    affiliation: National Yang Ming Chiao Tung University
+    email: jiayao920406.ee14@nycu.edu.tw
+  - family-names: Chiang
+    given-names: Meng-Fen
+    affiliation: National Yang Ming Chiao Tung University
+    email: meng.chiang@nycu.edu.tw
+repository-code: "https://github.com/Chu1004/QuirkyMind"
+license: MIT
+year: 2026
+preferred-citation:
+  type: conference-paper
+  title: "Faithful Persona Steering under Incongruity via Dual-Stream Refinement"
+  authors:
+    - family-names: Chu
+      given-names: Yu-An
+    - family-names: Pong
+      given-names: Jen-Ren
+    - family-names: Yeh
+      given-names: Chia-Yao
+    - family-names: Chiang
+      given-names: Meng-Fen
+  collection-title: "Findings of the Association for Computational Linguistics: ACL 2026"
+  year: 2026
+  address: "Vienna, Austria"
+  publisher: "Association for Computational Linguistics"
+  # TODO: add pages, url, doi after ACL Anthology entry is live

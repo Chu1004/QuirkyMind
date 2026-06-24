@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# Experiment artifacts
+results/
+logs/
+*.log
+*.ckpt
+*.pt
+*.bin
+*.safetensors
+wandb/
+
+# Data (do not commit large datasets / licensed corpora)
+dataset/*
+!dataset/.gitkeep
+!dataset/README.md
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
