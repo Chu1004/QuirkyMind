@@ -15,6 +15,14 @@ Our framework disentangles identity *definition* from its *expression* via three
 
 Evaluated on **Persona-Steered QA (PQA)** and **Narrative Inference (PNI)** across 7 ATP domains and PersonaChat, QuirkyMind uniquely resolves the **Accuracy–Individuation–Diversity Trilemma** that monolithic baselines cannot.
 
+## Framework Overview
+
+![QuirkyMind Architecture](docs/figures/architecture.png)
+
+> **Figure 3:** Three-stage architecture — Traits Anchoring (dual-stream latent state), In-Context Narrative Refinement (alternating InfoNCE + CE), and Persona-Steered Generalization (LoRA adapters for PQA / PNI).
+
+---
+
 > Code accompanying:  
 > **"Faithful Persona Steering under Incongruity via Dual-Stream Refinement"**  
 > Yu-An Chu, Jen-Ren Pong, Chia-Yao Yeh, Meng-Fen Chiang  
