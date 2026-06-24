@@ -230,12 +230,15 @@ If you use this code or build on our work, please cite:
 
 ```bibtex
 @inproceedings{chu-etal-2026-quirkymind,
-  title     = {Faithful Persona Steering under Incongruity via Dual-Stream Refinement},
-  author    = {Chu, Yu-An and Pong, Jen-Ren and Yeh, Chia-Yao and Chiang, Meng-Fen},
+  title = {Faithful Persona Steering under Incongruity via Dual-Stream Refinement},
+  author = {Chu, Yu-An and
+            Pong, Jen-Ren and
+            Yeh, Chia-Yao and
+            Chiang, Meng-Fen},
   booktitle = {Findings of the Association for Computational Linguistics: ACL 2026},
-  year      = {2026},
-  address   = {San Diego, USA},
-  publisher = {Association for Computational Linguistics},
+  year = {2026},
+  address = {San Diego, California, USA},
+  publisher = {Association for Computational Linguistics}
 }
 ```
 
