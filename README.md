@@ -234,7 +234,7 @@ If you use this code or build on our work, please cite:
   author    = {Chu, Yu-An and Pong, Jen-Ren and Yeh, Chia-Yao and Chiang, Meng-Fen},
   booktitle = {Findings of the Association for Computational Linguistics: ACL 2026},
   year      = {2026},
-  address   = {Vienna, Austria},
+  address   = {San Diego, USA},
   publisher = {Association for Computational Linguistics},
 }
 ```
